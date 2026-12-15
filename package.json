@@ -1,0 +1,13 @@
+{
+  "name": "agentic-ai-handbook",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Lecture slides for FYS 3810 / FYS 8810 Special Curriculum in Agentic AI (UiT)",
+  "scripts": {
+    "build": "./scripts/build_slides.sh",
+    "preview": "marp --preview slides/00-intro.md"
+  },
+  "devDependencies": {
+    "@marp-team/marp-cli": "^4.5.1"
+  }
+}

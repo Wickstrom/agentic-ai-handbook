@@ -1,6 +1,6 @@
 name: Publish slides
 
-# Rebuild and deploy the Marimo WASM decks on every push to main.
+# Rebuild and deploy the Marp decks on every push to main.
 #
 # Both the repository and the generated Pages site are public.
 
@@ -28,17 +28,18 @@ jobs:
       - name: Configure Pages
         uses: actions/configure-pages@v6
 
-      - name: Install uv
-        uses: astral-sh/setup-uv@v10.4.0
+      - name: Set up Node.js
+        uses: actions/setup-node@v7
         with:
-          python-version: '3.12'
+          node-version: '24'
+          cache: npm
 
-      # The committed uv.lock pins every dependency; --frozen makes CI fail
-      # instead of silently re-resolving when the lockfile is out of date.
-      - name: Install Python dependencies
-        run: uv sync --frozen
+      # The committed package-lock.json pins the Marp CLI and its
+      # dependencies; `npm ci` installs exactly those versions.
+      - name: Install Node dependencies
+        run: npm ci
 
-      - name: Export Marimo notebooks to WASM
+      - name: Build Marp decks
         run: ./scripts/build_slides.sh
 
       - name: Upload _slides/ artifact

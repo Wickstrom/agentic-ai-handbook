@@ -1,7 +1,7 @@
 #!/usr/bin/env bash
-# Export every Marimo lecture to a standalone WASM page under _slides/, and
-# copy the landing page next to them. Mirrors what the GitHub Actions workflow
-# does, so the site can be previewed locally before pushing.
+# Build every Marp deck in slides/ to a standalone HTML page under _slides/,
+# and copy the landing page next to them. Mirrors what the GitHub Actions
+# workflow does, so the site can be previewed locally before pushing.
 #
 # Usage: ./scripts/build_slides.sh
 
@@ -9,41 +9,37 @@ set -euo pipefail
 
 cd "$(dirname "$0")/.."
 
-if ! command -v uv >/dev/null 2>&1; then
-  echo "error: uv is not installed — see https://docs.astral.sh/uv/" >&2
+if ! command -v npm >/dev/null 2>&1; then
+  echo "error: Node.js and npm are required — see https://nodejs.org/" >&2
   exit 1
+fi
+
+# Install the pinned Marp CLI on first build (or after a clone).
+if [ ! -x node_modules/.bin/marp ]; then
+  echo "installing Node dependencies"
+  npm ci
 fi
 
 rm -rf _slides
 mkdir -p _slides
 
 shopt -s nullglob
-notebooks=(notebooks/*/*.py)
+decks=(slides/*.md)
 
-if [ ${#notebooks[@]} -eq 0 ]; then
-  echo "error: no notebooks found under notebooks/*/*.py" >&2
+if [ ${#decks[@]} -eq 0 ]; then
+  echo "error: no decks found under slides/*.md" >&2
   exit 1
 fi
 
-for nb in "${notebooks[@]}"; do
-  dir=$(dirname "$nb")
-  base=$(basename "$nb" .py)
-  target="_slides/$dir/$base"
-  mkdir -p "$target"
-
-  # Media (if any) must sit next to the exported HTML so relative paths resolve.
-  if [ -d "$dir/media" ]; then
-    cp -R "$dir/media" "$target/"
-  fi
-
-  echo "exporting $nb -> $target"
-  # --no-show-code keeps the published deck looking like slides; code remains
-  # visible in `marimo edit` locally.
-  uv run marimo export html-wasm "$nb" -o "$target" --mode run --no-show-code
+for deck in "${decks[@]}"; do
+  base=$(basename "$deck" .md)
+  echo "building $deck -> _slides/$base.html"
+  node_modules/.bin/marp --html --allow-local-files \
+    --output "_slides/$base.html" "$deck"
 done
 
 cp index.html _slides/index.html
 touch _slides/.nojekyll
 
-echo "done: _slides/ ($(find _slides -name index.html | wc -l | tr -d ' ') page(s))"
+echo "done: _slides/ (${#decks[@]} deck(s))"
 echo "preview: python3 -m http.server -d _slides 8000"

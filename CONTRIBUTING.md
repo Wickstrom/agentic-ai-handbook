@@ -6,39 +6,64 @@ the same rules apply: small changes, reviewable diffs, and no secrets.
 
 ## Adding or editing a lecture
 
-1. Copy the closest existing lecture in `notebooks/` as a template. Each one
-   starts with PEP 723 metadata, creates `marimo.App(..., layout_file=...)`,
-   and uses one `@app.cell` per slide.
-2. Create the layout file next to it:
-   `notebooks/<nn>/layouts/<name>.slides.json` containing
-   `{"type": "slides", "data": {}}`. Marimo rewrites it when you arrange the
-   slides in `marimo edit`.
+1. Every lecture is one file in `slides/`, named `<nn>-<slug>.md`. Copy the
+   closest existing deck as a template.
+2. A deck starts with the Marp frontmatter and uses `---` on its own line to
+   separate slides:
+
+   ```markdown
+   ---
+   marp: true
+   theme: default
+   paginate: true
+   size: 16:9
+   ---
+
+   <!-- _class: lead -->
+   <!-- _paginate: false -->
+
+   # Lecture title
+
+   **FYS 3810 / FYS 8810 — Special Curriculum in Agentic AI**
+
+   UiT The Arctic University of Norway · Week N, weekday date
+   ```
+
 3. Register the lecture in **both** places:
-   - the **Content** section of `README.md`,
-   - the module list in `index.html`.
-4. Export and check before committing:
+   - the **Content** table in `README.md` (slides link and exercises status),
+   - the lecture list in `index.html`.
+4. Preview and build before committing:
 
    ```bash
+   npm run preview
    ./scripts/build_slides.sh
-   python3 -m http.server -d _slides 8000
    ```
 
 ## Writing conventions
 
 - **One idea per slide.** If it needs scrolling, split it.
-- **Markdown first.** Interactivity is for quantities that are hard to grasp
-  statically (memory, cost, tokens per second) — not decoration.
-- **WASM-compatible.** Anything exported to the site must run in the browser:
-  pure Python plus `marimo`. Avoid native extensions and large downloads.
+- **Plain Markdown first.** Tables, bullet lists, and fenced code blocks are
+  all fine. Marp renders them.
+- **Keep decks self-contained.** No remote fonts, scripts, or images. Put any
+  local image in `slides/media/` and reference it relative to the slide; the
+  build script passes `--allow-local-files`.
+- **Speaker notes** go in an HTML comment at the end of a slide.
+- **Placeholders are honest.** A deck that is not written yet says
+  `*Slides in preparation*` and carries the planned topic in a note.
 - **No secrets.** Read API keys from environment variables; never paste them
-  into a cell, an output, or a commit.
+  into a slide, an output, or a commit.
 - **Cite.** Papers, documentation, and model versions go on the recap slide.
   The field changes quickly; an uncited claim ages badly.
 - **Be explicit about uncertainty.** Numbers in slides are estimates; say what
-  they assume (quantisation, bandwidth, utilisation).
+  they assume.
+
+## Exercises
+
+Exercises are listed per lecture in the README table. When an exercise sheet is
+ready, create it under `exercises/` and replace **In preparation** in the table
+with a link to it.
 
 ## Commits
 
 Keep the subject line in the imperative mood (`Add lecture on evaluating
-agents`) and mention the lecture directory in the body when the change is
-localised.
+agents`) and mention the lecture file in the body when the change is localised.

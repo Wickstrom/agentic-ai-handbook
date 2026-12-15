@@ -10,140 +10,119 @@ project where students design, implement, and evaluate an agentic system and
 analyse its results, limitations, failure modes, and ethical and security
 implications.
 
-This repository holds the lecture notebooks. They are written as
-[Marimo](https://marimo.io) notebooks: the same file is the source, the live
-notebook, the slide deck, and the browser-runnable WebAssembly app. The decks
-are published at
-**[wickstrom.github.io/agentic-ai-handbook](https://wickstrom.github.io/agentic-ai-handbook/)**.
+The lectures are written as plain **Markdown** files using
+[Marp](https://marp.app/). Each file is one deck; GitHub Actions renders every
+deck to a standalone HTML page and publishes it on GitHub Pages.
 
-> **Status:** draft. The first two lectures are drafted here; the rest of the
-> syllabus is being written as the course runs. See [Roadmap](#-roadmap).
+**Slides:** [wickstrom.github.io/agentic-ai-handbook](https://wickstrom.github.io/agentic-ai-handbook/)
+
+> **Status:** draft. Every scheduled lecture has its own deck; all but the first
+> are title-slide placeholders carrying the planned topic. Exercises are being
+> prepared and are listed in the table below.
 
 ## 📑 Content
 
-### Module 1 — Foundations
+Spring 2027. Lectures are held Mondays and Fridays, 12:00–14:00. Weeks 4–7 have
+a session on both days; from week 8 onwards the course meets on Fridays only.
 
-1. **Introduction to agentic AI** *(week 4)*
-   - From text generation to action
-   - What makes a system agentic: tools, memory, planning, autonomy
-   - The agent loop, and a minimal end-to-end agent
-   - Course stack, semester project, first look at prompt injection
+| # | Week | Date | Lecture | Slides | Exercises |
+|---:|---|---|---|---|---|
+| 1 | 4 | Mon 25 Jan | [Introduction to agentic AI](slides/00-intro.md) | [View](https://wickstrom.github.io/agentic-ai-handbook/00-intro.html) | In preparation |
+| 2 | 4 | Fri 29 Jan | [Local LLMs and compute](slides/01-local-llms.md) | [View](https://wickstrom.github.io/agentic-ai-handbook/01-local-llms.html) | In preparation |
+| 3 | 5 | Mon 1 Feb | [Prompting and context engineering](slides/02-prompting-context.md) | [View](https://wickstrom.github.io/agentic-ai-handbook/02-prompting-context.html) | In preparation |
+| 4 | 5 | Fri 5 Feb | [Agent harnesses, tool use, and agent loops](slides/03-harnesses-tools.md) | [View](https://wickstrom.github.io/agentic-ai-handbook/03-harnesses-tools.html) | In preparation |
+| 5 | 6 | Mon 8 Feb | [Evaluating agents](slides/04-evaluating-agents.md) | [View](https://wickstrom.github.io/agentic-ai-handbook/04-evaluating-agents.html) | In preparation |
+| 6 | 6 | Fri 12 Feb | [Frontier and open-weight models](slides/05-frontier-models.md) | [View](https://wickstrom.github.io/agentic-ai-handbook/05-frontier-models.html) | In preparation |
+| 7 | 7 | Mon 15 Feb | [Skills and MCP](slides/06-skills-mcp.md) | [View](https://wickstrom.github.io/agentic-ai-handbook/06-skills-mcp.html) | In preparation |
+| 8 | 7 | Fri 19 Feb | [Multi-agent systems and orchestration](slides/07-multi-agent.md) | [View](https://wickstrom.github.io/agentic-ai-handbook/07-multi-agent.html) | In preparation |
+| 9 | 8 | Fri 26 Feb | [Cyber security](slides/08-cyber-security.md) | [View](https://wickstrom.github.io/agentic-ai-handbook/08-cyber-security.html) | In preparation |
+| 10 | 9 | Fri 5 Mar | [Personal assistance](slides/09-personal-assistance.md) | [View](https://wickstrom.github.io/agentic-ai-handbook/09-personal-assistance.html) | In preparation |
+| 11 | 10 | Fri 12 Mar | [Forming teams and planning projects](slides/10-teams-projects.md) | [View](https://wickstrom.github.io/agentic-ai-handbook/10-teams-projects.html) | In preparation |
+| 12 | 13 | Fri 2 Apr | [Ethics, legal, and regulatory use](slides/11-ethics-regulation.md) | [View](https://wickstrom.github.io/agentic-ai-handbook/11-ethics-regulation.html) | In preparation |
+| 13 | 14 | Fri 9 Apr | [Advanced topics](slides/12-advanced-topics.md) | [View](https://wickstrom.github.io/agentic-ai-handbook/12-advanced-topics.html) | In preparation |
+| 14 | 15 | Fri 16 Apr | [Project presentations and feedback](slides/13-project-feedback-1.md) | [View](https://wickstrom.github.io/agentic-ai-handbook/13-project-feedback-1.html) | In preparation |
+| 15 | 17 | Fri 30 Apr | [Project presentations and feedback](slides/14-project-feedback-2.md) | [View](https://wickstrom.github.io/agentic-ai-handbook/14-project-feedback-2.html) | In preparation |
 
-   [![Slides](https://img.shields.io/badge/-Slides-blue?logo=marimo&style=flat&labelColor=gray)](https://wickstrom.github.io/agentic-ai-handbook/notebooks/00/intro/)
-   · [source](notebooks/00/intro.py)
-
-### Module 2 — Running models
-
-2. **Local LLMs and compute** *(week 5)*
-   - Weights, precision, and the KV cache
-   - Quantisation and inference engines (Ollama, llama.cpp, vLLM, MLX)
-   - Memory bandwidth, tokens per second, batching, and latency
-   - Local versus hosted: cost, capability, privacy
-
-   [![Slides](https://img.shields.io/badge/-Slides-blue?logo=marimo&style=flat&labelColor=gray)](https://wickstrom.github.io/agentic-ai-handbook/notebooks/01/local_llms/)
-   · [source](notebooks/01/local_llms.py)
-
-The slide links above are the live pages; they run entirely in the browser via
-WebAssembly. The source for each deck is the matching `.py` file.
+The **Lecture** column links to the Markdown source. The **Slides** link opens
+the rendered deck. Week 11, week 12 (Easter), week 16, and the examination in
+week 19 have no teaching.
 
 ## 🗂 Repository layout
 
 ```
-notebooks/
-├── 00/intro.py                 # Lecture 1 — Introduction to agentic AI
-│   └── layouts/intro.slides.json
-└── 01/local_llms.py            # Lecture 2 — Local LLMs and compute
-    └── layouts/local_llms.slides.json
-index.html                      # Landing page for the published site
-scripts/build_slides.sh         # Export every deck to _slides/ locally
+slides/
+├── 00-intro.md                  # Lecture 1 — four-slide intro deck
+├── 01-local-llms.md             # Lecture 2 — title-slide placeholder
+└── ...                          # one file per scheduled lecture (15 total)
+archive/marimo/                  # original Marimo notebooks (lectures 1–2)
+index.html                       # landing page for the published site
+scripts/build_slides.sh          # render every deck to _slides/ with Marp
+package.json / package-lock.json # pinned Marp CLI
 .github/workflows/publish-slides.yml
-pyproject.toml                  # Python and dependency pinning for `uv`
 ```
 
-Each lecture is **one cell per slide**. Slide order and any hidden cells are
-stored in the sibling `layouts/*.slides.json`, which Marimo writes when you
-edit the layout in `marimo edit` (the *slides* layout panel).
+Each `slides/<name>.md` file is a Marp deck: YAML frontmatter enables Marp, and
+`---` on its own line separates slides. The rendered HTML is generated at build
+time and is not committed.
 
-## 💻 How to run locally
+## ✍️ Writing and previewing slides
 
-The repo is packaged with [uv](https://docs.astral.sh/uv/), which installs
-Python and the dependencies in one step:
+Edit the Markdown directly. To preview with live reload while editing:
 
 ```bash
-uv sync
-uv run marimo edit notebooks/00/intro.py
+npm ci
+npm run preview          # opens slides/00-intro.md in the browser and watches it
 ```
 
-Each notebook also carries PEP 723 inline metadata, so `uv run marimo edit
-notebooks/00/intro.py` works without `uv sync` first. Editing a deck opens the
-reactive notebook; switch to the slide layout from Marimo's layout menu to
-present it.
+Or install the **Marp for VS Code** extension and use its preview pane. Anything
+valid in Markdown works, including tables, code fences and `<!-- comments -->`
+for speaker notes. Marp supports `<!-- _class: lead -->` for a title slide and
+`paginate: true` for slide numbers.
 
-To present without editing:
-
-```bash
-uv run marimo run notebooks/00/intro.py
-```
-
-## 🎞 Building the decks
-
-`scripts/build_slides.sh` exports every notebook to a standalone WebAssembly
-page under `_slides/`, together with the landing page:
+To build every deck to HTML and check the result locally:
 
 ```bash
 ./scripts/build_slides.sh
 python3 -m http.server -d _slides 8000   # then open http://localhost:8000
 ```
 
-The GitHub Actions workflow runs the same export on every push to `main` and
-deploys `_slides/` to GitHub Pages.
+The script renders each `slides/*.md` to `_slides/<name>.html` and copies
+`index.html` alongside it.
 
-> **Note on publishing.** Both this repository and the Pages site are public.
-> Never commit API keys or student data: the practical code reads credentials
-> from environment variables. Use the local build
-> (`./scripts/build_slides.sh`) if you want to preview a draft without
-> publishing it.
+## 🚀 Publishing
 
-## ✍️ Adding a lecture
+Every push to `main` runs `.github/workflows/publish-slides.yml`: it installs the
+locked Node dependencies, runs `scripts/build_slides.sh`, and deploys `_slides/`
+to GitHub Pages. Both the repository and the site are public.
 
-1. Create `notebooks/<nn>/<name>.py` using an existing lecture as the template
-   (header, `marimo.App`, one `@app.cell` per slide).
-2. Add `notebooks/<nn>/layouts/<name>.slides.json` containing
-   `{"type": "slides", "data": {}}`, then arrange slides in `marimo edit`.
-3. Add the lecture to the README **Content** section and to `index.html`.
-4. Run `./scripts/build_slides.sh` and check the export before committing.
+## ✍️ Adding or updating a lecture
 
-Conventions:
+1. Create `slides/<nn>-<slug>.md` (copy a placeholder as the template).
+2. Put the title, course line, and week/date on the first slide; replace
+   `*Slides in preparation*` with the real content as the lecture is written.
+3. Add the row to the **Content** table in this README and to the lecture list
+   in `index.html`.
+4. Run `./scripts/build_slides.sh` before committing.
 
-- **One idea per slide.** If a slide needs scrolling, split it.
-- **Slides are markdown-first.** Interactive calculators are welcome where
-  they teach a quantity (memory, cost, tokens/s); they must run in WASM, so
-  use pure Python plus `marimo`, not native extensions.
-- **No secrets in notebooks.** Practical code reads keys from environment
-  variables.
-- **Cite claims.** Papers, documentation, and versions belong in the recap
-  slide; the field moves too fast for uncited assertions.
+Exercises are listed in the README table next to each lecture. When an exercise
+sheet is ready, create it under `exercises/` and replace **In preparation** with
+a link to it.
 
-## 🗺 Roadmap
+## 📦 Archive
 
-| Week | Topic | Status |
-|---|---|---|
-| 4 | Introduction to agentic AI | ✅ |
-| 5 | Local LLMs and compute | ✅ |
-| 6 | Prompting and context engineering | planned |
-| 7 | Agent harnesses, tool use, and agent loops | planned |
-| 8 | Evaluating agents | planned |
-| 9 | Frontier and open-weight models | planned |
-| 10 | Skills and the Model Context Protocol (MCP) | planned |
-| 11 | Forming teams and planning projects | — |
-| 12 | Multi-agent systems and orchestration | planned |
-| 15 | Cyber security | planned |
-| 16 | Personal assistance | planned |
-| 17 | Ethics and responsible use | planned |
+`archive/marimo/` holds the original full-length Marimo notebooks for
+*Introduction to agentic AI* and *Local LLMs and compute*, including their
+interactive calculators. They are kept for reference and are no longer built or
+published. Run one with:
+
+```bash
+uv run marimo edit archive/marimo/00/intro.py
+```
+
+See `archive/marimo/README.md` for details.
 
 ## 🙏 Acknowledgements
 
-The structure of this repository — Marimo decks, WASM export, and a
-`uv`-packaged Python environment — follows the
+The course and repository layout follow the
 [Pattern Recognition handbook](https://github.com/Wickstrom/pattern-recognition-handbook)
 and, upstream of it, [Time Series Analysis with Python](https://github.com/FilippoMB/python-time-series-handbook).
