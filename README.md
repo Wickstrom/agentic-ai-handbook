@@ -29,7 +29,7 @@ a session on both days; from week 8 onwards the course meets on Tuesdays only.
 | # | Week | Date | Room | Lecture | Responsible | Slides | Exercises |
 |---:|---|---|---|---|---|---|---|
 | 1 | 4 | Mon 25 January | A289 | [Introduction to agentic AI](slides/00-intro.md) | Benjamin, Georgios, Kristoffer | [View](https://wickstrom.github.io/agentic-ai-handbook/00-intro.html) | In preparation |
-| 2 | 4 | Tue 26 January | B281 | [Local LLMs and compute](slides/01-local-llms.md) | Kristoffer | [View](https://wickstrom.github.io/agentic-ai-handbook/01-local-llms.html) | In preparation |
+| 2 | 4 | Tue 26 January | B281 | [Local LLMs and compute](slides/01-local-llms.md) | Kristoffer | [View](https://wickstrom.github.io/agentic-ai-handbook/01-local-llms.html) | [Exercises](exercises/01-local-llms.md) |
 | 3 | 5 | Mon 1 February | A289 | [Prompting and context engineering](slides/02-prompting-context.md) | Benjamin | [View](https://wickstrom.github.io/agentic-ai-handbook/02-prompting-context.html) | In preparation |
 | 4 | 5 | Tue 2 February | B281 | [Agent harnesses, tool use, and agent loops](slides/03-harnesses-tools.md) | Benjamin, Daniel (tbc) | [View](https://wickstrom.github.io/agentic-ai-handbook/03-harnesses-tools.html) | In preparation |
 | 5 | 6 | Mon 8 February | A289 | [Evaluating agents](slides/04-evaluating-agents.md) | Kristoffer | [View](https://wickstrom.github.io/agentic-ai-handbook/04-evaluating-agents.html) | In preparation |
