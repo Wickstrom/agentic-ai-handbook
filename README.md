@@ -10,16 +10,6 @@ project where students design, implement, and evaluate an agentic system and
 analyse its results, limitations, failure modes, and ethical and security
 implications.
 
-The lectures are written as plain **Markdown** files using
-[Marp](https://marp.app/). Each file is one deck; GitHub Actions renders every
-deck to a standalone HTML page and publishes it on GitHub Pages.
-
-**Slides:** [wickstrom.github.io/agentic-ai-handbook](https://wickstrom.github.io/agentic-ai-handbook/)
-
-> **Status:** draft. Every scheduled lecture has its own deck; all but the first
-> are title-slide placeholders carrying the planned topic. Exercises are being
-> prepared and are listed in the table below.
-
 ## 📑 Content
 
 Spring 2027. Lectures are held **Mondays and Tuesdays, 12:15–14:00**, in
@@ -123,8 +113,18 @@ consider citing it as follows:
 }
 ````
 
-## 🙏 Acknowledgements
-
-The course and repository layout are inspired by the
+This course and repository layout are inspired by the
 [Pattern Recognition handbook](https://github.com/Wickstrom/pattern-recognition-handbook)
-and, upstream of it, [Time Series Analysis with Python](https://github.com/FilippoMB/python-time-series-handbook).
+and, upstream of it, [Time Series Analysis with Python](https://github.com/FilippoMB/python-time-series-handbook)
+by Filippo Maria Bianchi. If you find this repository useful, please head over
+there and give them a star.
+
+````bibtex
+@misc{bianchi2024tsbook,
+  author       = {Filippo Maria Bianchi},
+  title        = {Time Series Analysis with Python},
+  year         = {2024},
+  howpublished = {Online},
+  url          = {https://github.com/FilippoMB/python-time-series-handbook}
+}
+````
