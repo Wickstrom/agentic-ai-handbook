@@ -115,7 +115,7 @@ consider citing it as follows:
 
 ````bibtex
 @misc{wickstrom2027agenticai,
-  author       = {Kristoffer Wickstrøm},
+  author       = {Kristoffer Wickstrøm and Benjamin Ricaud and Georgios Leontidis},
   title        = {Agentic AI Course},
   year         = {2027},
   howpublished = {Online},
