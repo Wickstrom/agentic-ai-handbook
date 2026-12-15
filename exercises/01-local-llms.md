@@ -31,8 +31,7 @@ size: 16:9
 
 ---
 
-## 3. Task
+## First simple task
 
-- Attach the exercise PDFs and form template in **Chat**
-- Ask the model to extract the fields and fill in the form
-- Check the result against the PDFs
+- Information is in free-text documents, but the registration form needs structured data
+- Use your locally hosted LLM to extract the information and fill in a `.csv` file
