@@ -14,6 +14,8 @@ size: 16:9
 
 ---
 
+---
+
 ## 1. Get started
 
 - Follow the guide: [lmstudio.ai/docs/app/basics](https://lmstudio.ai/docs/app/basics)
