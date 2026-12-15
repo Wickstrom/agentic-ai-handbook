@@ -14,11 +14,10 @@ size: 16:9
 
 ---
 
-## 1. Install and download
+## 1. Get started
 
-- Install [LM Studio](https://lmstudio.ai)
-- Download a small model: Qwen3 4B, Granite 4 Micro, or Llama 3.2 3B
-- Pick **Q4_K_M** (2–3 GB)
+- Follow the guide: [lmstudio.ai/docs/app/basics](https://lmstudio.ai/docs/app/basics)
+- Install LM Studio and download a small model (e.g. Qwen3 4B, Q4_K_M)
 
 ---
 
