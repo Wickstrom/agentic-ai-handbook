@@ -10,11 +10,6 @@ size: 16:9
 
 # Local LLMs and compute
 
-**FYS 3810 / FYS 8810 — Special Curriculum in Agentic AI**
-
-UiT The Arctic University of Norway · Week 4, Tuesday 26 January
-Forskningsparken, room B281 · 12:15–14:00
-
 *Slides in preparation*
 
 <!--

@@ -26,23 +26,23 @@ Spring 2027. Lectures are held **Mondays and Tuesdays, 12:15–14:00**, in
 **Forskningsparken** — room A289 on Mondays and B281 on Tuesdays. Weeks 4–7 have
 a session on both days; from week 8 onwards the course meets on Tuesdays only.
 
-| # | Week | Date | Room | Lecture | Responsible | Exercises |
-|---:|---|---|---|---|---|---|
-| 1 | 4 | Mon 25 January | A289 | [Introduction to agentic AI](https://wickstrom.github.io/agentic-ai-handbook/00-intro.html) | Benjamin, Georgios, Kristoffer | In preparation |
-| 2 | 4 | Tue 26 January | B281 | [Local LLMs and compute](https://wickstrom.github.io/agentic-ai-handbook/01-local-llms.html) | Kristoffer | [Exercises](exercises/01-local-llms.md) |
-| 3 | 5 | Mon 1 February | A289 | [Prompting and context engineering](https://wickstrom.github.io/agentic-ai-handbook/02-prompting-context.html) | Benjamin | In preparation |
-| 4 | 5 | Tue 2 February | B281 | [Agent harnesses, tool use, and agent loops](https://wickstrom.github.io/agentic-ai-handbook/03-harnesses-tools.html) | Benjamin, Daniel (tbc) | In preparation |
-| 5 | 6 | Mon 8 February | A289 | [Evaluating agents](https://wickstrom.github.io/agentic-ai-handbook/04-evaluating-agents.html) | Kristoffer | In preparation |
-| 6 | 6 | Tue 9 February | B281 | [Frontier and open-weight models](https://wickstrom.github.io/agentic-ai-handbook/05-frontier-models.html) | Georgios | In preparation |
-| 7 | 7 | Mon 15 February | A289 | [Skills and MCP](https://wickstrom.github.io/agentic-ai-handbook/06-skills-mcp.html) | Kristoffer | In preparation |
-| 8 | 7 | Tue 16 February | B281 | [Multi-agent systems and orchestration](https://wickstrom.github.io/agentic-ai-handbook/07-multi-agent.html) | Benjamin | In preparation |
-| 9 | 8 | Tue 23 February | B281 | [Cyber security](https://wickstrom.github.io/agentic-ai-handbook/08-cyber-security.html) | Georgios | In preparation |
-| 10 | 9 | Tue 2 March | B281 | [Personal assistance](https://wickstrom.github.io/agentic-ai-handbook/09-personal-assistance.html) | Georgios | In preparation |
-| 11 | 10 | Tue 9 March | B281 | [Forming teams and planning projects](https://wickstrom.github.io/agentic-ai-handbook/10-teams-projects.html) | Georgios, Benjamin, Kristoffer | In preparation |
-| 12 | 13 | Tue 30 March | B281 | [Ethics, legal, and regulatory use](https://wickstrom.github.io/agentic-ai-handbook/11-ethics-regulation.html) | Kristoffer | In preparation |
-| 13 | 14 | Tue 6 April | B281 | [Advanced topics](https://wickstrom.github.io/agentic-ai-handbook/12-advanced-topics.html) | Benjamin | In preparation |
-| 14 | 15 | Tue 13 April | B281 | [Project presentations and feedback](https://wickstrom.github.io/agentic-ai-handbook/13-project-feedback-1.html) | Georgios | In preparation |
-| 15 | 17 | Tue 27 April | B281 | [Project presentations and feedback](https://wickstrom.github.io/agentic-ai-handbook/14-project-feedback-2.html) | Kristoffer | In preparation |
+| Week | Date | Room | Lecture | Responsible | Exercises |
+|---|---|---|---|---|---|
+| 4 | Mon 25 January | A289 | [Introduction to agentic AI](https://wickstrom.github.io/agentic-ai-handbook/00-intro.html) | Benjamin, Georgios, Kristoffer | In preparation |
+| 4 | Tue 26 January | B281 | [Local LLMs and compute](https://wickstrom.github.io/agentic-ai-handbook/01-local-llms.html) | Kristoffer | [Exercises](https://wickstrom.github.io/agentic-ai-handbook/exercises/01-local-llms.html) |
+| 5 | Mon 1 February | A289 | [Prompting and context engineering](https://wickstrom.github.io/agentic-ai-handbook/02-prompting-context.html) | Benjamin | In preparation |
+| 5 | Tue 2 February | B281 | [Agent harnesses, tool use, and agent loops](https://wickstrom.github.io/agentic-ai-handbook/03-harnesses-tools.html) | Benjamin, Daniel (tbc) | In preparation |
+| 6 | Mon 8 February | A289 | [Evaluating agents](https://wickstrom.github.io/agentic-ai-handbook/04-evaluating-agents.html) | Kristoffer | In preparation |
+| 6 | Tue 9 February | B281 | [Frontier and open-weight models](https://wickstrom.github.io/agentic-ai-handbook/05-frontier-models.html) | Georgios | In preparation |
+| 7 | Mon 15 February | A289 | [Skills and MCP](https://wickstrom.github.io/agentic-ai-handbook/06-skills-mcp.html) | Kristoffer | In preparation |
+| 7 | Tue 16 February | B281 | [Multi-agent systems and orchestration](https://wickstrom.github.io/agentic-ai-handbook/07-multi-agent.html) | Benjamin | In preparation |
+| 8 | Tue 23 February | B281 | [Cyber security](https://wickstrom.github.io/agentic-ai-handbook/08-cyber-security.html) | Georgios | In preparation |
+| 9 | Tue 2 March | B281 | [Personal assistance](https://wickstrom.github.io/agentic-ai-handbook/09-personal-assistance.html) | Georgios | In preparation |
+| 10 | Tue 9 March | B281 | [Forming teams and planning projects](https://wickstrom.github.io/agentic-ai-handbook/10-teams-projects.html) | Georgios, Benjamin, Kristoffer | In preparation |
+| 13 | Tue 30 March | B281 | [Ethics, legal, and regulatory use](https://wickstrom.github.io/agentic-ai-handbook/11-ethics-regulation.html) | Kristoffer | In preparation |
+| 14 | Tue 6 April | B281 | [Advanced topics](https://wickstrom.github.io/agentic-ai-handbook/12-advanced-topics.html) | Benjamin | In preparation |
+| 15 | Tue 13 April | B281 | [Project presentations and feedback](https://wickstrom.github.io/agentic-ai-handbook/13-project-feedback-1.html) | Georgios | In preparation |
+| 17 | Tue 27 April | B281 | [Project presentations and feedback](https://wickstrom.github.io/agentic-ai-handbook/14-project-feedback-2.html) | Kristoffer | In preparation |
 
 The **Lecture** column opens the rendered deck. The Markdown source lives in
 `slides/`. The **Responsible** column lists the instructor(s) for each

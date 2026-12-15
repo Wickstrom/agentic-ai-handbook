@@ -38,6 +38,17 @@ for deck in "${decks[@]}"; do
     --output "_slides/$base.html" "$deck"
 done
 
+exercise_decks=(exercises/*.md)
+if [ ${#exercise_decks[@]} -gt 0 ]; then
+  mkdir -p _slides/exercises
+  for deck in "${exercise_decks[@]}"; do
+    base=$(basename "$deck" .md)
+    echo "building $deck -> _slides/exercises/$base.html"
+    node_modules/.bin/marp --html --allow-local-files \
+      --output "_slides/exercises/$base.html" "$deck"
+  done
+fi
+
 cp index.html _slides/index.html
 touch _slides/.nojekyll
 
