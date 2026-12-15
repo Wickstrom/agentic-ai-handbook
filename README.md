@@ -57,7 +57,6 @@ slides/
 ├── 00-intro.md                  # Lecture 1 — four-slide intro deck
 ├── 01-local-llms.md             # Lecture 2 — title-slide placeholder
 └── ...                          # one file per scheduled lecture (15 total)
-archive/marimo/                  # original Marimo notebooks (lectures 1–2)
 index.html                       # landing page for the published site
 scripts/build_slides.sh          # render every deck to _slides/ with Marp
 package.json / package-lock.json # pinned Marp CLI
@@ -100,32 +99,32 @@ to GitHub Pages. Both the repository and the site are public.
 
 ## ✍️ Adding or updating a lecture
 
-1. Create `slides/<nn>-<slug>.md` (copy a placeholder as the template).
-2. Put the title, course line, and week/date on the first slide; replace
-   `*Slides in preparation*` with the real content as the lecture is written.
-3. Add the row to the **Content** table in this README and to the lecture list
-   in `index.html`.
-4. Run `./scripts/build_slides.sh` before committing.
+Create `slides/<nn>-<slug>.md`, add it to the **Content** table above and to the
+lecture list in `index.html`, then run `./scripts/build_slides.sh`. See
+[`CONTRIBUTING.md`](CONTRIBUTING.md) for the deck template and writing
+conventions.
 
 Exercises are listed in the README table next to each lecture. When an exercise
 sheet is ready, create it under `exercises/` and replace **In preparation** with
 a link to it.
 
-## 📦 Archive
+## 📝 Citation
 
-`archive/marimo/` holds the original full-length Marimo notebooks for
-*Introduction to agentic AI* and *Local LLMs and compute*, including their
-interactive calculators. They are kept for reference and are no longer built or
-published. Run one with:
+If you are using this material in your courses or in your research, please
+consider citing it as follows:
 
-```bash
-uv run marimo edit archive/marimo/00/intro.py
-```
-
-See `archive/marimo/README.md` for details.
+````bibtex
+@misc{wickstrom2027agenticai,
+  author       = {Kristoffer Wickstrøm},
+  title        = {Agentic AI Course},
+  year         = {2027},
+  howpublished = {Online},
+  url          = {https://github.com/Wickstrom/agentic-ai-handbook}
+}
+````
 
 ## 🙏 Acknowledgements
 
-The course and repository layout follow the
+The course and repository layout are inspired by the
 [Pattern Recognition handbook](https://github.com/Wickstrom/pattern-recognition-handbook)
 and, upstream of it, [Time Series Analysis with Python](https://github.com/FilippoMB/python-time-series-handbook).

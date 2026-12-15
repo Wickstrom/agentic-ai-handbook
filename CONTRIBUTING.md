@@ -27,6 +27,7 @@ the same rules apply: small changes, reviewable diffs, and no secrets.
    **FYS 3810 / FYS 8810 — Special Curriculum in Agentic AI**
 
    UiT The Arctic University of Norway · Week N, weekday date
+   Forskningsparken, room A289/B281 · 12:15–14:00
    ```
 
 3. Register the lecture in **both** places:

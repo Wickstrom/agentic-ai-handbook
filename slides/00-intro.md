@@ -44,8 +44,8 @@ The model chooses the next action until the goal is reached or a budget runs out
 
 ---
 
-## Today and next week
+## Today and next session
 
 - **Today:** what makes a system agentic — and a first end-to-end agent
 - **Practical:** call a hosted model, add one tool, break the loop
-- **Next week:** local LLMs and compute — running a model on your own machine
+- **Next session:** local LLMs and compute — running a model on your own machine
