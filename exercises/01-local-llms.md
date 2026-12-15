@@ -31,17 +31,8 @@ size: 16:9
 
 ---
 
-## 3. Extract PDFs into a form
+## 3. Task
 
-- Set context length to at least 8192
-- Attach the exercise PDFs
-- Paste the form template and ask for filled JSON only
-- Verify every value against the PDFs
-
----
-
-## 4. Start the local server
-
-- **Developer** → load model → **Start server**
-- Listens on `http://localhost:1234`
-- Keep it running for the next exercise
+- Attach the exercise PDFs and form template in **Chat**
+- Ask the model to extract the fields and fill in the form
+- Check the result against the PDFs
