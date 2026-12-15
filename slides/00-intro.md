@@ -14,6 +14,8 @@ size: 16:9
 
 UiT The Arctic University of Norway · Week 4, Monday 25 January
 
+Forskningsparken, room A289 · 12:15–14:00
+
 ---
 
 ## What is agentic AI?

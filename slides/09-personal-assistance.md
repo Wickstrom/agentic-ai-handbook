@@ -12,7 +12,8 @@ size: 16:9
 
 **FYS 3810 / FYS 8810 — Special Curriculum in Agentic AI**
 
-UiT The Arctic University of Norway · Week 9, Friday 5 March
+UiT The Arctic University of Norway · Week 9, Tuesday 2 March
+Forskningsparken, room B281 · 12:15–14:00
 
 *Slides in preparation*
 
