@@ -16,6 +16,8 @@ UiT The Arctic University of Norway · Week 4, Monday 25 January
 
 Forskningsparken, room A289 · 12:15–14:00
 
+*Draft — subject to change*
+
 ---
 
 ## What is agentic AI?

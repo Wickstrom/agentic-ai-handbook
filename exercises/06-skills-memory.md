@@ -16,6 +16,8 @@ size: 16:9
 
 Week 7, Monday 15 February · Forskningsparken, room A289 · 12:15–14:00
 
+*Draft exercise — subject to change*
+
 ---
 
 ## Today's practical (≈55 min)

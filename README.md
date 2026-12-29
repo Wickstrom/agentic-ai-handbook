@@ -10,6 +10,9 @@ project where students design, implement, and evaluate an agentic system and
 analyse its results, limitations, failure modes, and ethical and security
 implications.
 
+> **Draft:** this handbook, its slides, and its exercises are under active
+> development. Content and the schedule may change.
+
 ## 📑 Content
 
 Spring 2027. Lectures are held **Mondays and Tuesdays, 12:15–14:00**, in

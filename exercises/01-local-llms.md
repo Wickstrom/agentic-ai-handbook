@@ -12,6 +12,8 @@ size: 16:9
 
 ## LM Studio
 
+*Draft exercise — subject to change*
+
 ---
 
 ---
