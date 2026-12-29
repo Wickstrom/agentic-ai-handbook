@@ -24,7 +24,7 @@ a session on both days; from week 8 onwards the course meets on Tuesdays only.
 | 5 | Tue 2 February | B281 | [Agent harnesses, tool use, and agent loops](https://wickstrom.github.io/agentic-ai-handbook/03-harnesses-tools.html) | Benjamin, Daniel (tbc) | In preparation |
 | 6 | Mon 8 February | A289 | [Evaluating agents](https://wickstrom.github.io/agentic-ai-handbook/04-evaluating-agents.html) | Kristoffer | In preparation |
 | 6 | Tue 9 February | B281 | [Frontier and open-weight models](https://wickstrom.github.io/agentic-ai-handbook/05-frontier-models.html) | Georgios | In preparation |
-| 7 | Mon 15 February | A289 | [Skills and MCP](https://wickstrom.github.io/agentic-ai-handbook/06-skills-mcp.html) | Kristoffer | In preparation |
+| 7 | Mon 15 February | A289 | [Skills and memory](https://wickstrom.github.io/agentic-ai-handbook/06-skills-memory.html) | Kristoffer | In preparation |
 | 7 | Tue 16 February | B281 | [Multi-agent systems and orchestration](https://wickstrom.github.io/agentic-ai-handbook/07-multi-agent.html) | Benjamin | In preparation |
 | 8 | Tue 23 February | B281 | [Cyber security](https://wickstrom.github.io/agentic-ai-handbook/08-cyber-security.html) | Georgios | In preparation |
 | 9 | Tue 2 March | B281 | [Personal assistance](https://wickstrom.github.io/agentic-ai-handbook/09-personal-assistance.html) | Georgios | In preparation |
