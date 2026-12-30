@@ -1,0 +1,7 @@
+trial,task,model,success,seconds,tokens,cost_usd,notes
+1,01-bugfix,my-model,0,0,0,,
+1,02-extract,my-model,0,0,0,,
+1,03-data,my-model,0,0,0,,
+2,01-bugfix,my-model,0,0,0,,
+2,02-extract,my-model,0,0,0,,
+2,03-data,my-model,0,0,0,,

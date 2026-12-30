@@ -25,7 +25,7 @@ a session on both days; from week 8 onwards the course meets on Tuesdays only.
 | 4 | Tue 26 January | B281 | [Local LLMs and compute](https://wickstrom.github.io/agentic-ai-handbook/01-local-llms.html) | Kristoffer | [Exercises](https://wickstrom.github.io/agentic-ai-handbook/exercises/01-local-llms.html) |
 | 5 | Mon 1 February | A289 | [Prompting and context engineering](https://wickstrom.github.io/agentic-ai-handbook/02-prompting-context.html) | Benjamin | In preparation |
 | 5 | Tue 2 February | B281 | [Agent harnesses, tool use, and agent loops](https://wickstrom.github.io/agentic-ai-handbook/03-harnesses-tools.html) | Benjamin, Daniel (tbc) | In preparation |
-| 6 | Mon 8 February | A289 | [Evaluating agents](https://wickstrom.github.io/agentic-ai-handbook/04-evaluating-agents.html) | Kristoffer | In preparation |
+| 6 | Mon 8 February | A289 | [Evaluating agents](https://wickstrom.github.io/agentic-ai-handbook/04-evaluating-agents.html) | Kristoffer | [Exercises](https://wickstrom.github.io/agentic-ai-handbook/exercises/04-evaluating-agents.html) |
 | 6 | Tue 9 February | B281 | [Frontier and open-weight models](https://wickstrom.github.io/agentic-ai-handbook/05-frontier-models.html) | Georgios | In preparation |
 | 7 | Mon 15 February | A289 | [Skills and memory](https://wickstrom.github.io/agentic-ai-handbook/06-skills-memory.html) | Kristoffer | [Exercises](https://wickstrom.github.io/agentic-ai-handbook/exercises/06-skills-memory.html) |
 | 7 | Tue 16 February | B281 | [Multi-agent systems and orchestration](https://wickstrom.github.io/agentic-ai-handbook/07-multi-agent.html) | Benjamin | In preparation |
@@ -48,7 +48,7 @@ co-teaching in week 5 is still to be confirmed. Week 11, week 12 (Easter), week
 ```
 slides/
 ├── 00-intro.md                  # Lecture 1 — four-slide intro deck
-├── 01-local-llms.md             # Lecture 2 — title-slide placeholder
+├── 01-local-llms.md             # Lecture 2 — local LLMs and compute
 └── ...                          # one file per scheduled lecture (15 total)
 index.html                       # landing page for the published site
 scripts/build_slides.sh          # render every deck to _slides/ with Marp
