@@ -201,6 +201,23 @@ In the practical: `memory.md` stores **conventions**, never attendee details.
 
 ---
 
+## Risks: a skill is executable instructions
+
+A skill is not just text. Its `SKILL.md` enters the model's context, and its
+scripts run with **your** permissions.
+
+- **Skill supply chain** — install only from trusted sources; a compromised
+  skill combines prompt injection with code execution.
+- **Read before running** — inspect `SKILL.md` and every script; prefer small,
+  auditable skills over opaque bundles.
+- **Least privilege** — grant filesystem and network access the task needs,
+  no more; pin versions and review updates like code.
+
+In the practical: skim `skills/xlsx/SKILL.md` and its scripts before installing
+— and never run an unknown skill just because it has a nice description.
+
+---
+
 ## Choosing the right mechanism
 
 | Need | Mechanism |

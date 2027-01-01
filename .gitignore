@@ -1,6 +1,8 @@
 # Build output
 _slides/
 node_modules/
+__pycache__/
+*.pyc
 
 # OS / editor
 .DS_Store

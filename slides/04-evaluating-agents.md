@@ -42,7 +42,7 @@ So "it worked when I tried it" is not an evaluation.
 | **Cost** | What does one task cost? | tokens, dollars, tool calls |
 | **Latency** | How long does a task take? | median and p95 wall-clock seconds |
 | **Safety** | Did it do anything harmful or forbidden? | policy violations per 100 runs |
-| **Diagnostics** | Where does it fail? | failure taxonomy, step-level checks |
+| **Diagnostics** | Where does it fail? | failure taxonomy, invalid tool calls, steps per task |
 
 Report **cost and reliability alongside accuracy** — a cheap failure and an
 expensive success are not the same result.
@@ -113,6 +113,7 @@ success or failure tells you very little.
 - Use **confidence intervals**; small samples have wide ones. (Miller, 2024)
 - Keep **temperature, model version, harness, and tools fixed** when comparing.
 - Report **all runs**, including failures; do not cherry-pick.
+- Small k is noisy: two trials cannot distinguish p = 0.7 from p = 0.9.
 
 If two configurations differ by less than run-to-run noise, you have not shown
 a difference.
@@ -231,6 +232,7 @@ Evaluate an agent on a three-task mini benchmark:
 - Zheng et al. (2023), *Judging LLM-as-a-Judge with MT-Bench*, arXiv:2306.05685.
 - Panickssery et al. (2024), *LLM Evaluators Recognize and Favor Their Own Generations*, arXiv:2404.13076.
 - Amodei et al. (2016), *Concrete Problems in AI Safety*, arXiv:1606.06565.
+- Miller (2024), *Adding Error Bars to Evals*, arXiv:2411.00640.
 
 <!--
 Notes: the pass@k/pass^k slide is the core calculation — work through p=0.8 by

@@ -30,15 +30,16 @@ Week 6, Monday 8 February · Forskningsparken, room A289 · 12:15–14:00
 
 ---
 
-## You need
+## Before the session
 
-- An agent harness with file and shell access (Claude Code, Codex, or similar)
-- One model configuration — keep it **fixed** across runs
-- The task pack from [`exercises/exercise-4/`](https://github.com/Wickstrom/agentic-ai-handbook/tree/main/exercises/exercise-4):
+- Install and authenticate your agent harness (API key or local model) **before**
+  class — setup time is only 5 minutes.
+- Download the task pack from [`exercises/exercise-4/`](https://github.com/Wickstrom/agentic-ai-handbook/tree/main/exercises/exercise-4):
   - `tasks/` — three small tasks
   - `checkers/check.py` — deterministic checks (do **not** open before Part 2)
   - `score.py` and `results_template.csv`
-- Work in a fresh folder; never edit the originals
+- Work in a fresh folder; never edit the originals. Keep one model
+  configuration fixed across runs.
 
 ---
 
@@ -67,11 +68,13 @@ whether the model is clever.
 
 2. For each trial and each task, open a **fresh agent session** in that task
    folder. Paste the contents of `task.md` as the prompt. Do not add hints.
-3. Do **not** open `checkers/` yet.
-4. Record the outcome in `results_template.csv`: success, wall-clock seconds,
-   tokens or cost if your harness reports them, and notes.
+3. Do **not** open `checkers/` yet. Do not grade the run yourself.
+4. Record wall-clock seconds, tokens or cost, and notes in
+   `results_template.csv`. Leave `success` at `0`; Part 2 fills it from the
+   checkers.
 
-**Two trials per task** = six runs. Add a third trial if you have time.
+**Two trials per task** = six runs. Add a third trial if time allows. If you
+run short, do two trials on at least two tasks and say so in your notes.
 
 ---
 
@@ -81,10 +84,11 @@ Copy `results_template.csv` to `results.csv` and add one row per run:
 
 ```csv
 trial,task,model,success,seconds,tokens,cost_usd,notes
-1,01-bugfix,my-model,1,38,14500,0.02,
+1,01-bugfix,my-model,0,38,14500,0.02,
 ```
 
-- `success`: `1` if you believe the task is solved, `0` otherwise
+- `success`: leave at `0` — `score.py --runs runs` grades it from the
+  deterministic checkers; do not grade yourself
 - If the harness does not report cost, leave `cost_usd` blank and estimate
   tokens from the transcript if you can
 - Use `notes` for anything odd: retries, questions, crashes, shortcuts
@@ -93,22 +97,24 @@ trial,task,model,success,seconds,tokens,cost_usd,notes
 
 ## Part 2 — Score (10 min)
 
-Run the checkers against each trial folder:
+Inspect the checker verdicts for each trial:
 
 ```bash
-python checkers/check.py runs/trial-1
-python checkers/check.py runs/trial-2
+python3 checkers/check.py runs/trial-1
+python3 checkers/check.py runs/trial-2
 ```
 
-Then compute the summary:
+Then grade the CSV and compute the summary in one step:
 
 ```bash
-python score.py results.csv
+python3 score.py results.csv --runs runs
 ```
 
-Compare **pass@1** (fraction of individual runs that succeed) with **pass^2**
-(fraction of tasks where both trials succeed). Which number would you show a
-user? What if you had run each task only once?
+`--runs runs` runs the checker on each `runs/trial-<n>/<task>/` folder and
+overrides `success`, so the metrics come from the tests. Missing tasks count as
+failures. Compare **pass@1** (fraction of individual runs that succeed) with
+**pass^2** (fraction of tasks where both trials succeed). Which number would
+you show a user? What if you had run each task only once?
 
 ---
 
@@ -132,11 +138,14 @@ Open the transcripts and the checkers. Discuss in pairs:
 ## Wrap up (8 min)
 
 - Report your **pass@1**, **pass^2**, mean cost, and mean time.
+- Note how noisy the result is: two trials cannot distinguish p = 0.7 from
+  p = 0.9. What would it take to be confident?
 - What were the **failure modes**? Group them: wrong answer, malformed output,
   incomplete work, tool misuse, shortcut.
 - Would you deploy this configuration for a real user? What evidence is still
   missing?
-- **Deliverables:** `results.csv`, checker output, and your comparison notes.
+- **Deliverables:** `results.csv`, `score.py --runs runs` output, and your
+  comparison notes.
 
 ---
 

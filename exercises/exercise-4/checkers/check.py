@@ -2,8 +2,8 @@
 """Deterministic checks for the Exercise 4 mini benchmark.
 
 Usage:
-    python checkers/check.py runs/trial-1
-    python checkers/check.py runs/trial-1 01-bugfix
+    python3 checkers/check.py runs/trial-1
+    python3 checkers/check.py runs/trial-1 01-bugfix
 
 A trial directory contains one subdirectory per task: 01-bugfix, 02-extract,
 03-data. The checkers live outside the agent's working directory on purpose.

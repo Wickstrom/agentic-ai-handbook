@@ -43,15 +43,19 @@ Week 4, Tuesday 26 January · Forskningsparken, room B281 · 12:15–14:00
 
 ---
 
-## Part 1 — Test offline (8 min)
+## Part 1 — Predict, then test offline (8 min)
 
-1. Open **Chat**, select the downloaded model, send a message.
-2. Note the **tokens/s** shown by LM Studio.
+1. Before running, estimate **weights** (parameters × bits / 8) plus a rough
+   **KV cache** for your context length. Write down the estimate.
+2. Open **Chat**, select the downloaded model, send a message. Note the
+   **tokens/s** and compare with the estimate from the lecture:
+   `tokens/s ≈ memory bandwidth / model size in memory`.
 3. Turn off Wi‑Fi and ask another question — it still works.
-4. Try the same prompt at a larger context length or with a larger model if
-   time allows. What changes: speed, memory, or both?
+4. Try a larger context or larger model if time allows: what changes, speed or
+   memory? Check memory use against your estimate.
 
-Keep a short note of model name, quantisation, and tokens/s for the wrap-up.
+Keep a short note of model name, quantisation, tokens/s, and estimate versus
+measured for the wrap-up.
 
 ---
 
@@ -95,12 +99,17 @@ Exact labels can vary, but they must be **consistent and faithful to the text**.
 - Run a model locally: `ollama run qwen3:4b`
 - Exit with `/bye`
 
-**Share with another student**
+**Remote access — safely**
 
-- Ollama listens on `localhost:11434` by default
-- Expose it: `OLLAMA_HOST=0.0.0.0:11434` (see [FAQ](https://docs.ollama.com/faq))
-- A classmate connects to `http://<your-ip>:11434`
-- **No authentication** — stop sharing afterwards
+Ollama has **no authentication**. Never expose it on `0.0.0.0` on a shared
+network: anyone could use your compute, delete models, or read prompts.
+
+- Keep Ollama on its default `127.0.0.1:11434`.
+- Demo remote access with an SSH tunnel from the client machine:
+  `ssh -N -L 11434:localhost:11434 user@<host-ip>`
+- Then connect to `http://localhost:11434` **on the client**; close the tunnel
+  when done and check `OLLAMA_HOST` is unset.
+- If SSH is unavailable, the instructor demonstrates it instead.
 
 ---
 

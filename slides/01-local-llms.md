@@ -37,7 +37,7 @@ fits, how fast it will decode, and when local inference is worth it.
 | Concern | Hosted API | Local model |
 |---|---|---|
 | Capability | Frontier models | Usually one generation behind, sometimes close |
-| Privacy | Prompts leave the machine | Data stays local |
+| Privacy | Prompts leave the machine | Prompts stay local if telemetry/cloud features are off |
 | Marginal cost | Per token, forever | Electricity + hardware |
 | Latency | Network + queue | No network, but slower decode |
 | Availability | Needs connectivity | Works offline |

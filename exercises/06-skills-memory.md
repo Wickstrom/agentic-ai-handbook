@@ -53,6 +53,10 @@ Week 7, Monday 15 February · Forskningsparken, room A289 · 12:15–14:00
 
 Ignore the `Comments` column and footer notes. Do not invent missing data.
 
+**Privacy note:** this workbook is synthetic. With real names, emails, or
+dietary details, check the data policy and consider a local model (week 4)
+before uploading it to a hosted agent.
+
 ---
 
 ## The task (same prompt both runs)
@@ -66,6 +70,20 @@ Rules: one row per person after removing duplicates; normalize values using `Cat
 
 ---
 
+## Normalization conventions
+
+| Field | Variants to map to the canonical value |
+|---|---|
+| Role | PhD / ph.d. / PhD candidate → PhD student; post-doc / Postdoctoral researcher → Postdoc; MSc / master student → Master's student; Forsker / researcher / Senior researcher → Researcher |
+| Institution | uit / UiT - ... → UiT The Arctic University of Norway; UiB → University of Bergen; UiO → University of Oslo; ntnu / Norwegian University... → NTNU; SINTEF Digital → SINTEF; Stockholm Univ. → Stockholm University |
+| Attendance | Mon / Mon only / Monday only → Monday; Tues / Tue / Tuesday only → Tuesday; Mon + Tue / Mon/Tue / both days → Both |
+| Diet | veg → Vegetarian; omnivore / none → No restrictions; Coeliac → Gluten-free; blank or `-` → Not specified |
+| Shirt | large → L; Medium → M; Small / s → S; X-Large → XL; 2XL / XXL → XXL |
+
+Use the same conventions in both runs and when checking your table.
+
+---
+
 ## Part 1 — Without the skill (10 min)
 
 1. Copy `messy_registrations.xlsx` into `run_without/`.
@@ -73,6 +91,9 @@ Rules: one row per person after removing duplicates; normalize values using `Cat
 3. Start a fresh session — make sure **no spreadsheet skill is active** (disable or uninstall it if your harness ships one).
 4. Paste the task prompt. Do not add extra hints.
 5. Save the outputs. Note the time, questions, and assumptions.
+
+If you run over, save what you have and move on — the comparison matters more
+than a perfect workbook.
 
 ---
 
@@ -85,6 +106,10 @@ npx skills add https://github.com/anthropics/skills --skill xlsx
 ```
 
 Or copy the `skills/xlsx/` folder from the repository into your harness skills directory.
+
+**Inspect before you install.** A skill is instructions plus executable
+scripts. Read `SKILL.md` and the scripts before running them; only install
+skills from sources you trust.
 
 Open its `SKILL.md` and skim what it adds: guidance for `openpyxl`/`pandas`, formulas instead of hardcoded values, recalculation, error checks, and documentation of assumptions.
 

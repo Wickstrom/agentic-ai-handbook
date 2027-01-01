@@ -13,5 +13,5 @@ keeping the function signature and return type.
 Run the public test with:
 
 ```bash
-python -m unittest test_inventory.py
+python3 -m unittest test_inventory.py
 ```
